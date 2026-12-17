@@ -82,19 +82,6 @@ A platform for monitoring, forecasting and paying for smart-meter utilities (ele
 
 <br>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/project-egypt-mobile.webp">
-  <img src="assets/project-egypt.webp" alt="Explore Egypt, freelance project delivered solo: travel community platform" width="100%">
-</picture>
-
-A community travel application where users plan multi-day trips, build itineraries together and share them.
-
-**My part:** freelance engagement, delivered solo, built against provided UI designs.
-
-`MongoDB` `Express` `React` `Node.js` `Tailwind` `REST APIs`<br>
-*Client work, private repository.*
-
-<br>
 
 <a href="https://github.com/AmiraDeef/HAPI">
 <picture>
